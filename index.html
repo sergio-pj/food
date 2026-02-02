@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SiteFood - Cardápio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand"><span class="logo-mark" aria-hidden></span> 🍰 SiteFood</h1>
+    <div class="actions">
+      <button id="open-cart" class="btn btn-primary">Carrinho <span id="cart-badge" class="badge">0</span></button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters">
+      <input id="search" type="search" placeholder="Buscar..." />
+      <select id="category-filter"><option value="all">Todas</option></select>
+    </section>
+
+    <section id="menu" class="menu"></section>
+  </main>
+
+  <!-- Sobre (modal) -->
+  <div id="about-modal" class="modal hidden">
+    <div class="modal-panel small">
+      <button id="close-about" class="close">×</button>
+      <h3>Sobre</h3>
+      <p><strong>Sua esposa</strong> — aqui conte brevemente a história dela, paixão pela confeitaria e experiência. (Texto provisório)</p>
+      <p><strong>O delivery</strong> — pequenas porções, copos e fatias fresquinhas, entregues com carinho.</p>
+      <p><strong>Missão</strong> — Levar sorrisos em forma de doce: qualidade, afeto e sabor artesanal.</p>
+      <p>Itens principais oferecidos:</p>
+      <ul>
+        <li>Copo da felicidade</li>
+        <li>Fatia de torta Brownie</li>
+        <li>Copo de Salgados</li>
+        <li>Fatia de bolo (sabores variados)</li>
+      </ul>
+      <p>Você pode editar o texto depois para personalizar com nomes, horários e contatos.</p>
+    </div>
+  </div>
+
+  <!-- Modal de montagem do lanche -->
+  <div id="assembler" class="modal hidden">
+    <div class="modal-panel">
+      <button id="close-assembler" class="close">×</button>
+      <div id="assembler-content"></div>
+    </div>
+  </div>
+
+  <!-- Carrinho -->
+  <aside id="cart" class="cart hidden">
+    <div class="cart-header">
+      <h2>Seu pedido</h2>
+      <button id="close-cart" class="close">×</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="coupon-area">
+        <input id="coupon" placeholder="Cupom" />
+        <button id="apply-coupon" class="btn">Aplicar</button>
+      </div>
+      <div class="totals">
+        <div>Subtotal: <span id="subtotal">R$ 0,00</span></div>
+        <div>Desconto: <span id="discount">R$ 0,00</span></div>
+        <div class="total">Total: <span id="total">R$ 0,00</span></div>
+      </div>
+      <button id="checkout" class="btn btn-primary">Finalizar via WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- Finalização (formulário dentro do modal de checkout) -->
+  <div id="checkout-modal" class="modal hidden">
+    <div class="modal-panel small">
+        <button id="close-checkout" class="close">×</button>
+      <h3>Finalizar pedido</h3>
+      <form id="checkout-form">
+        <label for="cf-name">Nome</label>
+        <input id="cf-name" name="name" type="text" placeholder="Seu nome" required />
+
+        <label for="cf-cep">CEP (opcional)</label>
+        <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px">
+          <input id="cf-cep" name="cep" type="text" placeholder="00000-000" style="flex:1" />
+          <button id="buscar-cep" class="btn" style="white-space:nowrap">🔎 Buscar CEP</button>
+        </div>
+
+        <label for="cf-address">Endereço</label>
+        <input id="cf-address" name="address" type="text" placeholder="Rua, bairro, cidade - UF" required />
+
+        <label for="cf-number">Número / Complemento</label>
+        <input id="cf-number" name="number" type="text" placeholder="Número, apto, etc" />
+
+        <label for="cf-payment">Pagamento</label>
+        <select id="cf-payment" name="payment" required>
+          <option value="Pix">Pix</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Enviar para WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js" type="module"></script>
+    <footer class="site-footer">
+      <div class="inner">
+        <div class="brand-row">
+          <span class="logo-mark" aria-hidden></span>
+          <div>
+            <strong style="display:block;color:#333">SiteFood</strong>
+            <small>Doces e salgados artesanais • Entrega com carinho</small>
+          </div>
+        </div>
+        <div class="info">
+          <p>Contato: 📞 (11) 916885328 • Horário: 10:00 - 20:00</p>
+          <div class="links">
+            <a href="#" id="open-about">Sobre</a>
+            <a href="#">Cardápio</a>
+          </div>
+        </div>
+        <div>
+          <small>© <span id="year"></span> SiteFood. Todos os direitos reservados.</small>
+        </div>
+      </div>
+    </footer>
+</body>
+</html>

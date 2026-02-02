@@ -1,0 +1,58 @@
+{
+  "categories": [
+    "Doces",
+    "Salgados",
+    "Bolos"
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "category": "Doces",
+      "name": "Copo da Felicidade",
+      "description": "Camadas de creme, chocolate e frutas — o copo que traz alegria.",
+      "price": 12.5,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><rect width='100%' height='100%' fill='%23F5E6D3'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='22' fill='%238B2B6B'>Copo da Felicidade</text></svg>",
+      "addons": [
+        {"name":"Morango extra","price":2.5},
+        {"name":"Granulado","price":1.0},
+        {"name":"Chantilly","price":1.5}
+      ]
+    },
+    {
+      "id": "p2",
+      "category": "Doces",
+      "name": "Fatia de Torta Brownie",
+      "description": "Brownie denso com cobertura cremosa — clássico irresistível.",
+      "price": 18.0,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><rect width='100%' height='100%' fill='%23fff4ea'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='20' fill='%2333221f'>Torta Brownie</text></svg>",
+      "addons": [
+        {"name":"Brigadeiro extra","price":2.0},
+        {"name":"Castanha","price":2.5}
+      ]
+    },
+    {
+      "id": "p3",
+      "category": "Salgados",
+      "name": "Copo de Salgados",
+      "description": "Mix de salgadinhos crocantes servidos no copo — prático e saboroso.",
+      "price": 10.0,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><rect width='100%' height='100%' fill='%23FBEFE2'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='20' fill='%238B2B6B'>Copo de Salgados</text></svg>",
+      "addons": [
+        {"name":"Catupiry","price":1.5},
+        {"name":"Ketchup","price":0.5}
+      ]
+    },
+    {
+      "id": "p4",
+      "category": "Bolos",
+      "name": "Fatia de Bolo (sabores variados)",
+      "description": "Fatia de bolo macio com opções de diversos sabores — escolha o seu.",
+      "price": 15.0,
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='240'><rect width='100%' height='100%' fill='%23FFF8F2'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='18' fill='%238B2B6B'>Fatia de Bolo</text></svg>",
+      "addons": [
+        {"name":"Recheio extra","price":2.0},
+        {"name":"Cobertura","price":1.5}
+      ]
+    }
+  ]
+}
